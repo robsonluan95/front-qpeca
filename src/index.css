@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-primary: #fcfcfc;
+  --color-bg-secondary: #ffffff;
+  --color-orange-500: #ff5c00;
+  --color-orange-600: #e65200;
+  --color-slate-900: #020617;
+  --color-slate-950: #02040a;
+}
+
+:root {
+  --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  --bg-primary: var(--color-bg-primary);
+  --bg-secondary: var(--color-bg-secondary);
+  --text-primary: #020617;
+  /* Deep Slate for authority */
+  --text-secondary: #475569;
+  --accent-color: #ff5c00;
+  /* High-vibrancy Orange */
+  --accent-hover: #e65200;
+  --border-color: #f1f5f9;
+  --success-color: #10b981;
+  --premium-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.05), 0 8px 10px -6px rgb(0 0 0 / 0.05);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  letter-spacing: -0.011em;
+}
+
+select,
+input,
+button {
+  font-family: inherit;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* NProgress Customization */
+#nprogress .bar {
+  background: #f97316 !important;
+  /* orange-500 */
+  height: 3px !important;
+}
+
+#nprogress .peg {
+  box-shadow: 0 0 10px #f97316, 0 0 5px #f97316 !important;
+}
